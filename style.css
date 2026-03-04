@@ -1,0 +1,21 @@
+body{
+font-family: Arial;
+text-align: center;
+}
+
+button{
+padding:10px 20px;
+margin:20px;
+cursor:pointer;
+}
+
+table{
+margin:auto;
+border-collapse: collapse;
+width:70%;
+}
+
+th,td{
+padding:10px;
+border:1px solid black;
+}
